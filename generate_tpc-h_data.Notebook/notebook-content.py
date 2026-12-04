@@ -50,7 +50,7 @@
 from lakebench.datagen import TPCHDataGenerator
 
 datagen = TPCHDataGenerator(
-    scale_factor=100,
+    scale_factor=1,
     target_folder_uri='/lakehouse/default/Files/tpch_sf100'
 )
 datagen.run()
